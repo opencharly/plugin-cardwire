@@ -54,7 +54,7 @@ content.
 - `candy/cardwire-install/` — the CachyOS/Arch install plan candy.
 - `charly.yml` — the root project manifest (`discover: candy`) + the
   `check-cardwire-local` R10 witness bed.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 
 ## Related
 
