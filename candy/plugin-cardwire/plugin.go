@@ -50,9 +50,10 @@ func NewProvider() pb.ProviderServer { return &provider{} }
 // sdk.NewMeta: there is NO schema-less plugin, the schema is the uniform surface every
 // plugin presents.
 func NewMeta() pb.PluginMetaServer {
-	return sdk.NewMeta("2026.243.0001",
+	return sdk.NewMeta(
 		[]sdk.ProvidedCapability{},
-		schemaFS)
+		schemaFS,
+	)
 }
 
 // CliMain is the plugin's CLI entrypoint (command:cardwire dispatch).
